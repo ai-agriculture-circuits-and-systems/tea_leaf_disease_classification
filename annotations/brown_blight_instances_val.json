@@ -1,0 +1,2387 @@
+{
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "description": "Tea Leaf Disease Classification brown_blight val split",
+    "url": ""
+  },
+  "images": [
+    {
+      "id": 1045401541,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5081.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7038145061,
+      "file_name": "tea_leaves/brown_blight/images/20211226_003153.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3408866010,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6440.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9372859645,
+      "file_name": "tea_leaves/brown_blight/images/image_0_8272.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9443077071,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5338.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8119925474,
+      "file_name": "tea_leaves/brown_blight/images/image_0_7589.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7064939868,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2455.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1899246733,
+      "file_name": "tea_leaves/brown_blight/images/image_0_1684.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2635348175,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6378.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6275200786,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5187.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1374193931,
+      "file_name": "tea_leaves/brown_blight/images/image_0_364.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8590606773,
+      "file_name": "tea_leaves/brown_blight/images/image_0_925.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3774495416,
+      "file_name": "tea_leaves/brown_blight/images/20211226_003111.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5492343697,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6714.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6455856543,
+      "file_name": "tea_leaves/brown_blight/images/image_0_1709.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2222579138,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5578.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7079764393,
+      "file_name": "tea_leaves/brown_blight/images/20211228_131114.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2638746067,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6695.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8741010242,
+      "file_name": "tea_leaves/brown_blight/images/20211226_002839.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1376489012,
+      "file_name": "tea_leaves/brown_blight/images/image_0_7010.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3166013064,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6270.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6418224498,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6917.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2057660211,
+      "file_name": "tea_leaves/brown_blight/images/image_0_1285.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9614769775,
+      "file_name": "tea_leaves/brown_blight/images/image_0_7826.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9318995008,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6488.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1823918678,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2440.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8142771525,
+      "file_name": "tea_leaves/brown_blight/images/image_0_3292.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8429827024,
+      "file_name": "tea_leaves/brown_blight/images/image_0_7116.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2641690132,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2676.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8353306688,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5102.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3823868358,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5026.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9521883525,
+      "file_name": "tea_leaves/brown_blight/images/image_0_8824.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4357315707,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6561.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3088402505,
+      "file_name": "tea_leaves/brown_blight/images/image_0_7397.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5301588602,
+      "file_name": "tea_leaves/brown_blight/images/image_0_7055.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7574324283,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6679.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5708048682,
+      "file_name": "tea_leaves/brown_blight/images/20211226_003230.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2411559455,
+      "file_name": "tea_leaves/brown_blight/images/image_0_498.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9572561710,
+      "file_name": "tea_leaves/brown_blight/images/image_0_3041.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2646148339,
+      "file_name": "tea_leaves/brown_blight/images/image_0_8496.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6536173647,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2677.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8602642952,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2908.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8387838686,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5310.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5233027945,
+      "file_name": "tea_leaves/brown_blight/images/image_0_3983.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7971433748,
+      "file_name": "tea_leaves/brown_blight/images/image_0_1915.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4542006750,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5511.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9342099741,
+      "file_name": "tea_leaves/brown_blight/images/image_0_3853.jpg",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "id": 4808937406,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6934.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3448104058,
+      "file_name": "tea_leaves/brown_blight/images/image_0_913.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2403442014,
+      "file_name": "tea_leaves/brown_blight/images/20211227_164100.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8274641229,
+      "file_name": "tea_leaves/brown_blight/images/image_0_9320.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6209716033,
+      "file_name": "tea_leaves/brown_blight/images/20211227_164141.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7580760720,
+      "file_name": "tea_leaves/brown_blight/images/image_0_9389.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5233750364,
+      "file_name": "tea_leaves/brown_blight/images/image_0_8169.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9132680688,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2435.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8845245349,
+      "file_name": "tea_leaves/brown_blight/images/image_0_113.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9502788086,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5621.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8167771524,
+      "file_name": "tea_leaves/brown_blight/images/image_0_1523.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9494854017,
+      "file_name": "tea_leaves/brown_blight/images/image_0_4021.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8336998642,
+      "file_name": "tea_leaves/brown_blight/images/image_0_1459.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2467266042,
+      "file_name": "tea_leaves/brown_blight/images/image_0_8693.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4937234977,
+      "file_name": "tea_leaves/brown_blight/images/image_0_22.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3501528029,
+      "file_name": "tea_leaves/brown_blight/images/image_0_3882.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9998056774,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5011.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3817653789,
+      "file_name": "tea_leaves/brown_blight/images/image_0_1283.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2244083949,
+      "file_name": "tea_leaves/brown_blight/images/20211225_233753.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5923492585,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2729.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8353572134,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6979.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8807847502,
+      "file_name": "tea_leaves/brown_blight/images/20211226_000224.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8114146887,
+      "file_name": "tea_leaves/brown_blight/images/20211226_000950.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4263793213,
+      "file_name": "tea_leaves/brown_blight/images/20211225_234800.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8055625652,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6279.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1414346583,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5815.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4927612757,
+      "file_name": "tea_leaves/brown_blight/images/image_0_9083.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1413478954,
+      "file_name": "tea_leaves/brown_blight/images/image_0_3016.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7563029872,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2632.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3225313856,
+      "file_name": "tea_leaves/brown_blight/images/image_0_4668.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1188361846,
+      "file_name": "tea_leaves/brown_blight/images/20211226_002041.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2006681776,
+      "file_name": "tea_leaves/brown_blight/images/20211225_234729.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3862275862,
+      "file_name": "tea_leaves/brown_blight/images/image_0_243.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9271410724,
+      "file_name": "tea_leaves/brown_blight/images/image_0_3856.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6173695015,
+      "file_name": "tea_leaves/brown_blight/images/image_0_8255.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3872023077,
+      "file_name": "tea_leaves/brown_blight/images/image_0_8410.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2659752094,
+      "file_name": "tea_leaves/brown_blight/images/20211228_122234.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6032848466,
+      "file_name": "tea_leaves/brown_blight/images/20211226_000350.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9067081067,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2844.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6789467773,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6698.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9520739379,
+      "file_name": "tea_leaves/brown_blight/images/image_0_6616.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4847154265,
+      "file_name": "tea_leaves/brown_blight/images/image_0_8706.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2816503638,
+      "file_name": "tea_leaves/brown_blight/images/image_0_3836.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1329263139,
+      "file_name": "tea_leaves/brown_blight/images/image_0_7250.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1487532354,
+      "file_name": "tea_leaves/brown_blight/images/image_0_8384.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7027818668,
+      "file_name": "tea_leaves/brown_blight/images/image_0_4542.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4916756116,
+      "file_name": "tea_leaves/brown_blight/images/image_0_3727.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6359769497,
+      "file_name": "tea_leaves/brown_blight/images/image_0_9646.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8563957593,
+      "file_name": "tea_leaves/brown_blight/images/image_0_7464.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1030731254,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2662.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7660853808,
+      "file_name": "tea_leaves/brown_blight/images/20211226_003136.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9745961234,
+      "file_name": "tea_leaves/brown_blight/images/20211227_163047.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8684867076,
+      "file_name": "tea_leaves/brown_blight/images/20211225_234901.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7967868023,
+      "file_name": "tea_leaves/brown_blight/images/image_0_4773.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4801671077,
+      "file_name": "tea_leaves/brown_blight/images/image_0_1676.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4522840077,
+      "file_name": "tea_leaves/brown_blight/images/image_0_1168.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8175231990,
+      "file_name": "tea_leaves/brown_blight/images/20211227_164301.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8287880216,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2927.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9039405967,
+      "file_name": "tea_leaves/brown_blight/images/image_0_1408.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5390235941,
+      "file_name": "tea_leaves/brown_blight/images/image_0_7804.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3283582899,
+      "file_name": "tea_leaves/brown_blight/images/image_0_4470.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6897938149,
+      "file_name": "tea_leaves/brown_blight/images/image_0_3937.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9318732233,
+      "file_name": "tea_leaves/brown_blight/images/image_0_9120.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1480307374,
+      "file_name": "tea_leaves/brown_blight/images/20211227_154456.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7715044505,
+      "file_name": "tea_leaves/brown_blight/images/image_0_4937.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9552584856,
+      "file_name": "tea_leaves/brown_blight/images/20211226_002557.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7511877214,
+      "file_name": "tea_leaves/brown_blight/images/image_0_285.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9245767894,
+      "file_name": "tea_leaves/brown_blight/images/image_0_685.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1628219428,
+      "file_name": "tea_leaves/brown_blight/images/20211227_163456.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9951055551,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5807.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7887062722,
+      "file_name": "tea_leaves/brown_blight/images/image_0_609.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1849941048,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2398.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6565880018,
+      "file_name": "tea_leaves/brown_blight/images/20211226_003553.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2104652525,
+      "file_name": "tea_leaves/brown_blight/images/20211226_002639.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2527882236,
+      "file_name": "tea_leaves/brown_blight/images/image_0_5953.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6027915573,
+      "file_name": "tea_leaves/brown_blight/images/image_0_2165.jpg",
+      "width": 256,
+      "height": 256
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1045401541,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 7038145061,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 3408866010,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 9372859645,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 9443077071,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 8119925474,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 7064939868,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 1899246733,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 2635348175,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 6275200786,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 11,
+      "image_id": 1374193931,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 12,
+      "image_id": 8590606773,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 13,
+      "image_id": 3774495416,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 14,
+      "image_id": 5492343697,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 15,
+      "image_id": 6455856543,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 16,
+      "image_id": 2222579138,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 17,
+      "image_id": 7079764393,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 18,
+      "image_id": 2638746067,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 19,
+      "image_id": 8741010242,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 20,
+      "image_id": 1376489012,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 21,
+      "image_id": 3166013064,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 22,
+      "image_id": 6418224498,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 23,
+      "image_id": 2057660211,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 24,
+      "image_id": 9614769775,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 25,
+      "image_id": 9318995008,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 26,
+      "image_id": 1823918678,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 27,
+      "image_id": 8142771525,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 28,
+      "image_id": 8429827024,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 29,
+      "image_id": 2641690132,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 30,
+      "image_id": 8353306688,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 31,
+      "image_id": 3823868358,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 32,
+      "image_id": 9521883525,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 33,
+      "image_id": 4357315707,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 34,
+      "image_id": 3088402505,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 35,
+      "image_id": 5301588602,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 36,
+      "image_id": 7574324283,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 37,
+      "image_id": 5708048682,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 38,
+      "image_id": 2411559455,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 39,
+      "image_id": 9572561710,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 40,
+      "image_id": 2646148339,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 41,
+      "image_id": 6536173647,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 42,
+      "image_id": 8602642952,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 43,
+      "image_id": 8387838686,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 44,
+      "image_id": 5233027945,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 45,
+      "image_id": 7971433748,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 46,
+      "image_id": 4542006750,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 47,
+      "image_id": 9342099741,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 48,
+      "image_id": 4808937406,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 49,
+      "image_id": 3448104058,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 50,
+      "image_id": 2403442014,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 51,
+      "image_id": 8274641229,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 52,
+      "image_id": 6209716033,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 53,
+      "image_id": 7580760720,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 54,
+      "image_id": 5233750364,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 55,
+      "image_id": 9132680688,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 56,
+      "image_id": 8845245349,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 57,
+      "image_id": 9502788086,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 58,
+      "image_id": 8167771524,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 59,
+      "image_id": 9494854017,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 60,
+      "image_id": 8336998642,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 61,
+      "image_id": 2467266042,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 62,
+      "image_id": 4937234977,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 63,
+      "image_id": 3501528029,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 64,
+      "image_id": 9998056774,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 65,
+      "image_id": 3817653789,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 66,
+      "image_id": 2244083949,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 67,
+      "image_id": 5923492585,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 68,
+      "image_id": 8353572134,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 69,
+      "image_id": 8807847502,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 70,
+      "image_id": 8114146887,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 71,
+      "image_id": 4263793213,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 72,
+      "image_id": 8055625652,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 73,
+      "image_id": 1414346583,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 74,
+      "image_id": 4927612757,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 75,
+      "image_id": 1413478954,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 76,
+      "image_id": 7563029872,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 77,
+      "image_id": 3225313856,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 78,
+      "image_id": 1188361846,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 79,
+      "image_id": 2006681776,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 80,
+      "image_id": 3862275862,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 81,
+      "image_id": 9271410724,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 82,
+      "image_id": 6173695015,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 83,
+      "image_id": 3872023077,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 84,
+      "image_id": 2659752094,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 85,
+      "image_id": 6032848466,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 86,
+      "image_id": 9067081067,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 87,
+      "image_id": 6789467773,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 88,
+      "image_id": 9520739379,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 89,
+      "image_id": 4847154265,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 90,
+      "image_id": 2816503638,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 91,
+      "image_id": 1329263139,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 92,
+      "image_id": 1487532354,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 93,
+      "image_id": 7027818668,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 94,
+      "image_id": 4916756116,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 95,
+      "image_id": 6359769497,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 96,
+      "image_id": 8563957593,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 97,
+      "image_id": 1030731254,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 98,
+      "image_id": 7660853808,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 99,
+      "image_id": 9745961234,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 100,
+      "image_id": 8684867076,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 101,
+      "image_id": 7967868023,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 102,
+      "image_id": 4801671077,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 103,
+      "image_id": 4522840077,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 104,
+      "image_id": 8175231990,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 105,
+      "image_id": 8287880216,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 106,
+      "image_id": 9039405967,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 107,
+      "image_id": 5390235941,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 108,
+      "image_id": 3283582899,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 109,
+      "image_id": 6897938149,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 110,
+      "image_id": 9318732233,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 111,
+      "image_id": 1480307374,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 112,
+      "image_id": 7715044505,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 113,
+      "image_id": 9552584856,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 114,
+      "image_id": 7511877214,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 115,
+      "image_id": 9245767894,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 116,
+      "image_id": 1628219428,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 117,
+      "image_id": 9951055551,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 118,
+      "image_id": 7887062722,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 119,
+      "image_id": 1849941048,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 120,
+      "image_id": 6565880018,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 121,
+      "image_id": 2104652525,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 122,
+      "image_id": 2527882236,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 123,
+      "image_id": 6027915573,
+      "category_id": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 0,
+      "name": "background",
+      "supercategory": "background"
+    },
+    {
+      "id": 1,
+      "name": "healthy",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 2,
+      "name": "brown_blight",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 3,
+      "name": "red_spot",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 4,
+      "name": "gray_blight",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 5,
+      "name": "algal_spot",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 6,
+      "name": "helopeltis",
+      "supercategory": "tea_leaf"
+    }
+  ],
+  "licenses": []
+}

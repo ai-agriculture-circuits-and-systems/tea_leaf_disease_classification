@@ -1,0 +1,3242 @@
+{
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "description": "Tea Leaf Disease Classification red_spot test split",
+    "url": ""
+  },
+  "images": [
+    {
+      "id": 7208875182,
+      "file_name": "tea_leaves/red_spot/images/image_0_2761.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8051303601,
+      "file_name": "tea_leaves/red_spot/images/20211227_155502.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5242558581,
+      "file_name": "tea_leaves/red_spot/images/20211227_160525.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6615772952,
+      "file_name": "tea_leaves/red_spot/images/20211227_155639.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7287660286,
+      "file_name": "tea_leaves/red_spot/images/image_0_647.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2948597689,
+      "file_name": "tea_leaves/red_spot/images/20211225_230116.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8851819025,
+      "file_name": "tea_leaves/red_spot/images/20211227_161617.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1656965940,
+      "file_name": "tea_leaves/red_spot/images/image_0_1080.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2283099048,
+      "file_name": "tea_leaves/red_spot/images/image_0_3171.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1745073132,
+      "file_name": "tea_leaves/red_spot/images/image_0_3124.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5643455601,
+      "file_name": "tea_leaves/red_spot/images/20211227_161112.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6379785799,
+      "file_name": "tea_leaves/red_spot/images/20211228_125648.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6156859593,
+      "file_name": "tea_leaves/red_spot/images/image_0_2178.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5272192652,
+      "file_name": "tea_leaves/red_spot/images/image_0_715.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8319861577,
+      "file_name": "tea_leaves/red_spot/images/20211227_155554.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2816856002,
+      "file_name": "tea_leaves/red_spot/images/20211228_125351.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1476267765,
+      "file_name": "tea_leaves/red_spot/images/20220101_094744.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5800472726,
+      "file_name": "tea_leaves/red_spot/images/20211228_125918.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4888976107,
+      "file_name": "tea_leaves/red_spot/images/image_0_877.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9847609942,
+      "file_name": "tea_leaves/red_spot/images/image_0_1709.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3611730607,
+      "file_name": "tea_leaves/red_spot/images/image_0_1249.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1177037191,
+      "file_name": "tea_leaves/red_spot/images/image_0_803.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2862580514,
+      "file_name": "tea_leaves/red_spot/images/20211228_125730.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3099598393,
+      "file_name": "tea_leaves/red_spot/images/20211228_114553.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7299588902,
+      "file_name": "tea_leaves/red_spot/images/20211225_231053.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6517879876,
+      "file_name": "tea_leaves/red_spot/images/image_0_985.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4029933383,
+      "file_name": "tea_leaves/red_spot/images/image_0_1616.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5724104807,
+      "file_name": "tea_leaves/red_spot/images/20211227_160346.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2091110392,
+      "file_name": "tea_leaves/red_spot/images/image_0_1163.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5148874777,
+      "file_name": "tea_leaves/red_spot/images/image_0_1331.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7284231629,
+      "file_name": "tea_leaves/red_spot/images/20211225_225839.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7669411995,
+      "file_name": "tea_leaves/red_spot/images/image_0_3163.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7644370237,
+      "file_name": "tea_leaves/red_spot/images/image_0_612.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9714154125,
+      "file_name": "tea_leaves/red_spot/images/20211225_225415.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3730164808,
+      "file_name": "tea_leaves/red_spot/images/20211227_162208.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5762798066,
+      "file_name": "tea_leaves/red_spot/images/image_0_2304.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6029108297,
+      "file_name": "tea_leaves/red_spot/images/image_0_2079.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7819308266,
+      "file_name": "tea_leaves/red_spot/images/image_0_1680.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4384458544,
+      "file_name": "tea_leaves/red_spot/images/image_0_1622.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9928332507,
+      "file_name": "tea_leaves/red_spot/images/image_0_2113.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9450191496,
+      "file_name": "tea_leaves/red_spot/images/image_0_2498.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4375344313,
+      "file_name": "tea_leaves/red_spot/images/20211228_122703.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2644530420,
+      "file_name": "tea_leaves/red_spot/images/20211227_162350.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8758679872,
+      "file_name": "tea_leaves/red_spot/images/image_0_3102.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5471476542,
+      "file_name": "tea_leaves/red_spot/images/image_0_2039.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2905713862,
+      "file_name": "tea_leaves/red_spot/images/20211227_162727.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3191080158,
+      "file_name": "tea_leaves/red_spot/images/image_0_2686.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8530682509,
+      "file_name": "tea_leaves/red_spot/images/image_0_1954.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1947846536,
+      "file_name": "tea_leaves/red_spot/images/20211228_123202.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1399814190,
+      "file_name": "tea_leaves/red_spot/images/image_0_2140.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2256963263,
+      "file_name": "tea_leaves/red_spot/images/20211228_124137.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8132952175,
+      "file_name": "tea_leaves/red_spot/images/20211227_155546.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7383209819,
+      "file_name": "tea_leaves/red_spot/images/image_0_2025.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4270509344,
+      "file_name": "tea_leaves/red_spot/images/image_0_2424.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4849244510,
+      "file_name": "tea_leaves/red_spot/images/image_0_498.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2464947111,
+      "file_name": "tea_leaves/red_spot/images/image_0_616.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3652177162,
+      "file_name": "tea_leaves/red_spot/images/20211228_120810.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8016370475,
+      "file_name": "tea_leaves/red_spot/images/20211227_162012.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9472845227,
+      "file_name": "tea_leaves/red_spot/images/20211227_160644.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7621837272,
+      "file_name": "tea_leaves/red_spot/images/20211228_125655.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8054800052,
+      "file_name": "tea_leaves/red_spot/images/20211225_234230.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5955681113,
+      "file_name": "tea_leaves/red_spot/images/image_0_679.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8978841208,
+      "file_name": "tea_leaves/red_spot/images/image_0_1648.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9896793624,
+      "file_name": "tea_leaves/red_spot/images/image_0_2496.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3614802878,
+      "file_name": "tea_leaves/red_spot/images/20211228_114907.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4458568966,
+      "file_name": "tea_leaves/red_spot/images/image_0_1777.jpg",
+      "width": 256,
+      "height": 255
+    },
+    {
+      "id": 5890777060,
+      "file_name": "tea_leaves/red_spot/images/image_0_579.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7283402865,
+      "file_name": "tea_leaves/red_spot/images/20211225_232142.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2857285874,
+      "file_name": "tea_leaves/red_spot/images/20211228_115707.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6116328331,
+      "file_name": "tea_leaves/red_spot/images/image_0_3056.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6860455739,
+      "file_name": "tea_leaves/red_spot/images/image_0_3008.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1657332895,
+      "file_name": "tea_leaves/red_spot/images/image_0_1038.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8405395474,
+      "file_name": "tea_leaves/red_spot/images/image_0_1587.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6327851734,
+      "file_name": "tea_leaves/red_spot/images/20211225_232533.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9839779301,
+      "file_name": "tea_leaves/red_spot/images/20211227_155509.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6679238067,
+      "file_name": "tea_leaves/red_spot/images/image_0_617.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6026067331,
+      "file_name": "tea_leaves/red_spot/images/image_0_2698.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3623909457,
+      "file_name": "tea_leaves/red_spot/images/20211227_161755.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3525731180,
+      "file_name": "tea_leaves/red_spot/images/image_0_2262.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3311800595,
+      "file_name": "tea_leaves/red_spot/images/20211225_225401.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6664112944,
+      "file_name": "tea_leaves/red_spot/images/20211227_155948.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8760816841,
+      "file_name": "tea_leaves/red_spot/images/image_0_161.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1925849664,
+      "file_name": "tea_leaves/red_spot/images/image_0_2887.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6496125284,
+      "file_name": "tea_leaves/red_spot/images/20211205_154920.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5917749099,
+      "file_name": "tea_leaves/red_spot/images/image_0_31.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8036283591,
+      "file_name": "tea_leaves/red_spot/images/20211227_155845.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6512893223,
+      "file_name": "tea_leaves/red_spot/images/20211227_155315.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1032890748,
+      "file_name": "tea_leaves/red_spot/images/image_0_3224.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3367281613,
+      "file_name": "tea_leaves/red_spot/images/image_0_1942.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7170035867,
+      "file_name": "tea_leaves/red_spot/images/image_0_1490.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9167818867,
+      "file_name": "tea_leaves/red_spot/images/20211227_161157.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9551336752,
+      "file_name": "tea_leaves/red_spot/images/image_0_1283.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2175796270,
+      "file_name": "tea_leaves/red_spot/images/image_0_219.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3990207237,
+      "file_name": "tea_leaves/red_spot/images/20211227_160030.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8458986290,
+      "file_name": "tea_leaves/red_spot/images/20211228_115741.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9557152825,
+      "file_name": "tea_leaves/red_spot/images/image_0_524.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2053340395,
+      "file_name": "tea_leaves/red_spot/images/20211225_225552.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4229655123,
+      "file_name": "tea_leaves/red_spot/images/image_0_2720.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2789699964,
+      "file_name": "tea_leaves/red_spot/images/image_0_2989.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8922944637,
+      "file_name": "tea_leaves/red_spot/images/image_0_3094.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5795053375,
+      "file_name": "tea_leaves/red_spot/images/20211228_114659.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9344682909,
+      "file_name": "tea_leaves/red_spot/images/image_0_558.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8493628076,
+      "file_name": "tea_leaves/red_spot/images/20211227_163240.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1945371087,
+      "file_name": "tea_leaves/red_spot/images/image_0_840.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2126486708,
+      "file_name": "tea_leaves/red_spot/images/20211227_155821.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4717855364,
+      "file_name": "tea_leaves/red_spot/images/image_0_577.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2601024462,
+      "file_name": "tea_leaves/red_spot/images/20211227_160216.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3667755547,
+      "file_name": "tea_leaves/red_spot/images/image_0_886.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4103972090,
+      "file_name": "tea_leaves/red_spot/images/20211225_223733.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6319219078,
+      "file_name": "tea_leaves/red_spot/images/image_0_1212.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2130170713,
+      "file_name": "tea_leaves/red_spot/images/20211228_125116.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4098742235,
+      "file_name": "tea_leaves/red_spot/images/image_0_1370.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6305477232,
+      "file_name": "tea_leaves/red_spot/images/image_0_909.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4640371971,
+      "file_name": "tea_leaves/red_spot/images/image_0_1159.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5225781678,
+      "file_name": "tea_leaves/red_spot/images/20211225_231325.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3180476376,
+      "file_name": "tea_leaves/red_spot/images/image_0_2098.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3215533630,
+      "file_name": "tea_leaves/red_spot/images/image_0_180.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1190035339,
+      "file_name": "tea_leaves/red_spot/images/image_0_2913.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4568952037,
+      "file_name": "tea_leaves/red_spot/images/image_0_1594.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1440023393,
+      "file_name": "tea_leaves/red_spot/images/image_0_1126.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8773174767,
+      "file_name": "tea_leaves/red_spot/images/20211227_161354.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4161212006,
+      "file_name": "tea_leaves/red_spot/images/image_0_3117.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7578978166,
+      "file_name": "tea_leaves/red_spot/images/image_0_2353.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3147057748,
+      "file_name": "tea_leaves/red_spot/images/image_0_466.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2341294428,
+      "file_name": "tea_leaves/red_spot/images/20211225_231744.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3015756701,
+      "file_name": "tea_leaves/red_spot/images/image_0_774.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2231050383,
+      "file_name": "tea_leaves/red_spot/images/image_0_1686.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2279341134,
+      "file_name": "tea_leaves/red_spot/images/image_0_1072.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2632366123,
+      "file_name": "tea_leaves/red_spot/images/image_0_2043.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1581995616,
+      "file_name": "tea_leaves/red_spot/images/20211228_123044.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7984263811,
+      "file_name": "tea_leaves/red_spot/images/20211228_123253.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6007816662,
+      "file_name": "tea_leaves/red_spot/images/image_0_1664.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7791005207,
+      "file_name": "tea_leaves/red_spot/images/image_0_1999.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2975956553,
+      "file_name": "tea_leaves/red_spot/images/20211225_223433.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5556178865,
+      "file_name": "tea_leaves/red_spot/images/image_0_1770.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9476083141,
+      "file_name": "tea_leaves/red_spot/images/image_0_2647.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6213390095,
+      "file_name": "tea_leaves/red_spot/images/image_0_1417.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9398777547,
+      "file_name": "tea_leaves/red_spot/images/20211227_165233.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1128208800,
+      "file_name": "tea_leaves/red_spot/images/image_0_1917.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6350652349,
+      "file_name": "tea_leaves/red_spot/images/image_0_1222.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9076520919,
+      "file_name": "tea_leaves/red_spot/images/image_0_1081.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5476878796,
+      "file_name": "tea_leaves/red_spot/images/image_0_3068.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9567845559,
+      "file_name": "tea_leaves/red_spot/images/image_0_2799.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2387153389,
+      "file_name": "tea_leaves/red_spot/images/image_0_1169.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3433728090,
+      "file_name": "tea_leaves/red_spot/images/20211227_165202.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9582435789,
+      "file_name": "tea_leaves/red_spot/images/image_0_741.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3929071930,
+      "file_name": "tea_leaves/red_spot/images/image_0_295.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4694006766,
+      "file_name": "tea_leaves/red_spot/images/image_0_1980.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9977376010,
+      "file_name": "tea_leaves/red_spot/images/image_0_1802.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6723465072,
+      "file_name": "tea_leaves/red_spot/images/image_0_1187.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5551851207,
+      "file_name": "tea_leaves/red_spot/images/20211228_120527.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8351314794,
+      "file_name": "tea_leaves/red_spot/images/20211227_160630.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1639930257,
+      "file_name": "tea_leaves/red_spot/images/image_0_2090.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1276071938,
+      "file_name": "tea_leaves/red_spot/images/image_0_1678.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8334990498,
+      "file_name": "tea_leaves/red_spot/images/image_0_897.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8992965973,
+      "file_name": "tea_leaves/red_spot/images/image_0_1364.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9835196375,
+      "file_name": "tea_leaves/red_spot/images/20211225_225644.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1014300199,
+      "file_name": "tea_leaves/red_spot/images/image_0_2007.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7096572673,
+      "file_name": "tea_leaves/red_spot/images/20211227_160024.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7304864811,
+      "file_name": "tea_leaves/red_spot/images/20211225_232129.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3707894519,
+      "file_name": "tea_leaves/red_spot/images/image_0_2679.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4761670680,
+      "file_name": "tea_leaves/red_spot/images/image_0_2767.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6541835920,
+      "file_name": "tea_leaves/red_spot/images/image_0_576.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3383010244,
+      "file_name": "tea_leaves/red_spot/images/image_0_2765.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8951078342,
+      "file_name": "tea_leaves/red_spot/images/image_0_936.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9544922985,
+      "file_name": "tea_leaves/red_spot/images/image_0_2829.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6803779350,
+      "file_name": "tea_leaves/red_spot/images/20211228_123340.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9375715920,
+      "file_name": "tea_leaves/red_spot/images/image_0_128.jpg",
+      "width": 256,
+      "height": 256
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 7208875182,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 8051303601,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 5242558581,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 6615772952,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 7287660286,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 2948597689,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 8851819025,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 1656965940,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 2283099048,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 1745073132,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 11,
+      "image_id": 5643455601,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 12,
+      "image_id": 6379785799,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 13,
+      "image_id": 6156859593,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 14,
+      "image_id": 5272192652,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 15,
+      "image_id": 8319861577,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 16,
+      "image_id": 2816856002,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 17,
+      "image_id": 1476267765,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 18,
+      "image_id": 5800472726,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 19,
+      "image_id": 4888976107,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 20,
+      "image_id": 9847609942,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 21,
+      "image_id": 3611730607,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 22,
+      "image_id": 1177037191,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 23,
+      "image_id": 2862580514,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 24,
+      "image_id": 3099598393,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 25,
+      "image_id": 7299588902,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 26,
+      "image_id": 6517879876,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 27,
+      "image_id": 4029933383,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 28,
+      "image_id": 5724104807,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 29,
+      "image_id": 2091110392,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 30,
+      "image_id": 5148874777,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 31,
+      "image_id": 7284231629,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 32,
+      "image_id": 7669411995,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 33,
+      "image_id": 7644370237,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 34,
+      "image_id": 9714154125,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 35,
+      "image_id": 3730164808,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 36,
+      "image_id": 5762798066,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 37,
+      "image_id": 6029108297,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 38,
+      "image_id": 7819308266,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 39,
+      "image_id": 4384458544,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 40,
+      "image_id": 9928332507,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 41,
+      "image_id": 9450191496,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 42,
+      "image_id": 4375344313,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 43,
+      "image_id": 2644530420,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 44,
+      "image_id": 8758679872,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 45,
+      "image_id": 5471476542,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 46,
+      "image_id": 2905713862,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 47,
+      "image_id": 3191080158,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 48,
+      "image_id": 8530682509,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 49,
+      "image_id": 1947846536,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 50,
+      "image_id": 1399814190,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 51,
+      "image_id": 2256963263,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 52,
+      "image_id": 8132952175,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 53,
+      "image_id": 7383209819,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 54,
+      "image_id": 4270509344,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 55,
+      "image_id": 4849244510,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 56,
+      "image_id": 2464947111,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 57,
+      "image_id": 3652177162,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 58,
+      "image_id": 8016370475,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 59,
+      "image_id": 9472845227,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 60,
+      "image_id": 7621837272,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 61,
+      "image_id": 8054800052,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 62,
+      "image_id": 5955681113,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 63,
+      "image_id": 8978841208,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 64,
+      "image_id": 9896793624,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 65,
+      "image_id": 3614802878,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 66,
+      "image_id": 4458568966,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 67,
+      "image_id": 5890777060,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 68,
+      "image_id": 7283402865,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 69,
+      "image_id": 2857285874,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 70,
+      "image_id": 6116328331,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 71,
+      "image_id": 6860455739,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 72,
+      "image_id": 1657332895,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 73,
+      "image_id": 8405395474,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 74,
+      "image_id": 6327851734,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 75,
+      "image_id": 9839779301,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 76,
+      "image_id": 6679238067,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 77,
+      "image_id": 6026067331,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 78,
+      "image_id": 3623909457,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 79,
+      "image_id": 3525731180,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 80,
+      "image_id": 3311800595,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 81,
+      "image_id": 6664112944,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 82,
+      "image_id": 8760816841,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 83,
+      "image_id": 1925849664,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 84,
+      "image_id": 6496125284,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 85,
+      "image_id": 5917749099,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 86,
+      "image_id": 8036283591,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 87,
+      "image_id": 6512893223,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 88,
+      "image_id": 1032890748,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 89,
+      "image_id": 3367281613,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 90,
+      "image_id": 7170035867,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 91,
+      "image_id": 9167818867,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 92,
+      "image_id": 9551336752,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 93,
+      "image_id": 2175796270,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 94,
+      "image_id": 3990207237,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 95,
+      "image_id": 8458986290,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 96,
+      "image_id": 9557152825,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 97,
+      "image_id": 2053340395,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 98,
+      "image_id": 4229655123,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 99,
+      "image_id": 2789699964,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 100,
+      "image_id": 8922944637,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 101,
+      "image_id": 5795053375,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 102,
+      "image_id": 9344682909,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 103,
+      "image_id": 8493628076,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 104,
+      "image_id": 1945371087,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 105,
+      "image_id": 2126486708,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 106,
+      "image_id": 4717855364,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 107,
+      "image_id": 2601024462,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 108,
+      "image_id": 3667755547,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 109,
+      "image_id": 4103972090,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 110,
+      "image_id": 6319219078,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 111,
+      "image_id": 2130170713,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 112,
+      "image_id": 4098742235,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 113,
+      "image_id": 6305477232,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 114,
+      "image_id": 4640371971,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 115,
+      "image_id": 5225781678,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 116,
+      "image_id": 3180476376,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 117,
+      "image_id": 3215533630,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 118,
+      "image_id": 1190035339,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 119,
+      "image_id": 4568952037,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 120,
+      "image_id": 1440023393,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 121,
+      "image_id": 8773174767,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 122,
+      "image_id": 4161212006,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 123,
+      "image_id": 7578978166,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 124,
+      "image_id": 3147057748,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 125,
+      "image_id": 2341294428,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 126,
+      "image_id": 3015756701,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 127,
+      "image_id": 2231050383,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 128,
+      "image_id": 2279341134,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 129,
+      "image_id": 2632366123,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 130,
+      "image_id": 1581995616,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 131,
+      "image_id": 7984263811,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 132,
+      "image_id": 6007816662,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 133,
+      "image_id": 7791005207,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 134,
+      "image_id": 2975956553,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 135,
+      "image_id": 5556178865,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 136,
+      "image_id": 9476083141,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 137,
+      "image_id": 6213390095,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 138,
+      "image_id": 9398777547,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 139,
+      "image_id": 1128208800,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 140,
+      "image_id": 6350652349,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 141,
+      "image_id": 9076520919,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 142,
+      "image_id": 5476878796,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 143,
+      "image_id": 9567845559,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 144,
+      "image_id": 2387153389,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 145,
+      "image_id": 3433728090,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 146,
+      "image_id": 9582435789,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 147,
+      "image_id": 3929071930,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 148,
+      "image_id": 4694006766,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 149,
+      "image_id": 9977376010,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 150,
+      "image_id": 6723465072,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 151,
+      "image_id": 5551851207,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 152,
+      "image_id": 8351314794,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 153,
+      "image_id": 1639930257,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 154,
+      "image_id": 1276071938,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 155,
+      "image_id": 8334990498,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 156,
+      "image_id": 8992965973,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 157,
+      "image_id": 9835196375,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 158,
+      "image_id": 1014300199,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 159,
+      "image_id": 7096572673,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 160,
+      "image_id": 7304864811,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 161,
+      "image_id": 3707894519,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 162,
+      "image_id": 4761670680,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 163,
+      "image_id": 6541835920,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 164,
+      "image_id": 3383010244,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 165,
+      "image_id": 8951078342,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 166,
+      "image_id": 9544922985,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 167,
+      "image_id": 6803779350,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 168,
+      "image_id": 9375715920,
+      "category_id": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 0,
+      "name": "background",
+      "supercategory": "background"
+    },
+    {
+      "id": 1,
+      "name": "healthy",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 2,
+      "name": "brown_blight",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 3,
+      "name": "red_spot",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 4,
+      "name": "gray_blight",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 5,
+      "name": "algal_spot",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 6,
+      "name": "helopeltis",
+      "supercategory": "tea_leaf"
+    }
+  ],
+  "licenses": []
+}

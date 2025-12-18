@@ -1,0 +1,264 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 5678901123,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_997.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 5678901124,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_960.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 5678901125,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_96.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 5678901126,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_95.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 5678901127,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_942.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 5678901128,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_94.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 5678901129,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_935.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 5678901130,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_924.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 5678901131,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_923.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 5678901132,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_918.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 6789012123,
+      "image_id": 5678901123,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 6789012124,
+      "image_id": 5678901124,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 6789012125,
+      "image_id": 5678901125,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 6789012126,
+      "image_id": 5678901126,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 6789012127,
+      "image_id": 5678901127,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 6789012128,
+      "image_id": 5678901128,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 6789012129,
+      "image_id": 5678901129,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 6789012130,
+      "image_id": 5678901130,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 6789012131,
+      "image_id": 5678901131,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 6789012132,
+      "image_id": 5678901132,
+      "category_id": 5,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 5,
+      "name": "algal_spot",
+      "supercategory": "tea_leaf_disease_classification"
+    }
+  ]
+} 

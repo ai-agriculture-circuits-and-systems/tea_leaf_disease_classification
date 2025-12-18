@@ -1,0 +1,264 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 2345678123,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_999.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 2345678124,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_996.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 2345678125,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_9988.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 2345678126,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_9901.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 2345678127,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_9924.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 2345678128,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_9896.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 2345678129,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_9885.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 2345678130,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_9848.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 2345678131,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_9866.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 2345678132,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_9838.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3456789123,
+      "image_id": 2345678123,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 3456789124,
+      "image_id": 2345678124,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 3456789125,
+      "image_id": 2345678125,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 3456789126,
+      "image_id": 2345678126,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 3456789127,
+      "image_id": 2345678127,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 3456789128,
+      "image_id": 2345678128,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 3456789129,
+      "image_id": 2345678129,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 3456789130,
+      "image_id": 2345678130,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 3456789131,
+      "image_id": 2345678131,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 3456789132,
+      "image_id": 2345678132,
+      "category_id": 2,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2,
+      "name": "brown_blight",
+      "supercategory": "tea_leaf_disease_classification"
+    }
+  ]
+} 

@@ -1,0 +1,2862 @@
+{
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "description": "Tea Leaf Disease Classification healthy val split",
+    "url": ""
+  },
+  "images": [
+    {
+      "id": 8327321724,
+      "file_name": "tea_leaves/healthy/images/image_0_1711.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4182096836,
+      "file_name": "tea_leaves/healthy/images/image_0_1700.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6856623023,
+      "file_name": "tea_leaves/healthy/images/image_0_1883.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3940784889,
+      "file_name": "tea_leaves/healthy/images/image_0_1070.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7258755820,
+      "file_name": "tea_leaves/healthy/images/20220101_103605.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4837226515,
+      "file_name": "tea_leaves/healthy/images/image_0_1259.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7082580822,
+      "file_name": "tea_leaves/healthy/images/image_0_2905.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9718542698,
+      "file_name": "tea_leaves/healthy/images/image_0_1605.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4310593027,
+      "file_name": "tea_leaves/healthy/images/20220101_091835.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7292716807,
+      "file_name": "tea_leaves/healthy/images/image_0_2695.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8675684517,
+      "file_name": "tea_leaves/healthy/images/image_0_1303.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7334297722,
+      "file_name": "tea_leaves/healthy/images/image_0_1644.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7753314888,
+      "file_name": "tea_leaves/healthy/images/image_0_3278.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3220559457,
+      "file_name": "tea_leaves/healthy/images/image_0_715.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8714621685,
+      "file_name": "tea_leaves/healthy/images/20220101_104154.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9440496366,
+      "file_name": "tea_leaves/healthy/images/20220101_100953.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1906426098,
+      "file_name": "tea_leaves/healthy/images/image_0_975.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3554658908,
+      "file_name": "tea_leaves/healthy/images/image_0_1936.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2895820333,
+      "file_name": "tea_leaves/healthy/images/20220101_104751.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3238930129,
+      "file_name": "tea_leaves/healthy/images/image_0_2755.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8365073287,
+      "file_name": "tea_leaves/healthy/images/image_0_847.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9370456607,
+      "file_name": "tea_leaves/healthy/images/image_0_2487.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3058414549,
+      "file_name": "tea_leaves/healthy/images/image_0_3470.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4438484229,
+      "file_name": "tea_leaves/healthy/images/20220101_101844.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2047459444,
+      "file_name": "tea_leaves/healthy/images/image_0_2390.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9032305362,
+      "file_name": "tea_leaves/healthy/images/image_0_173.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1594541582,
+      "file_name": "tea_leaves/healthy/images/image_0_2528.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1132651347,
+      "file_name": "tea_leaves/healthy/images/image_0_2727.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7758831493,
+      "file_name": "tea_leaves/healthy/images/20220101_093447.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5440372889,
+      "file_name": "tea_leaves/healthy/images/20220101_100908.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4763744036,
+      "file_name": "tea_leaves/healthy/images/image_0_444.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2620215676,
+      "file_name": "tea_leaves/healthy/images/image_0_3378.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4242363420,
+      "file_name": "tea_leaves/healthy/images/20220101_093025.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8947390051,
+      "file_name": "tea_leaves/healthy/images/image_0_3204.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1751306592,
+      "file_name": "tea_leaves/healthy/images/image_0_1479.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1514857370,
+      "file_name": "tea_leaves/healthy/images/image_0_1331.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5360996890,
+      "file_name": "tea_leaves/healthy/images/image_0_1457.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1523234099,
+      "file_name": "tea_leaves/healthy/images/image_0_3578.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4620654288,
+      "file_name": "tea_leaves/healthy/images/image_0_658.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3851983411,
+      "file_name": "tea_leaves/healthy/images/image_0_496.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5275866726,
+      "file_name": "tea_leaves/healthy/images/20220101_094704.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7520296484,
+      "file_name": "tea_leaves/healthy/images/20220101_093919.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5120946400,
+      "file_name": "tea_leaves/healthy/images/image_0_3126.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1914710538,
+      "file_name": "tea_leaves/healthy/images/image_0_2442.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4729518068,
+      "file_name": "tea_leaves/healthy/images/20220101_102035.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3880653013,
+      "file_name": "tea_leaves/healthy/images/image_0_494.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6291510168,
+      "file_name": "tea_leaves/healthy/images/image_0_1633.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9663456848,
+      "file_name": "tea_leaves/healthy/images/20220101_093950.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8141182338,
+      "file_name": "tea_leaves/healthy/images/image_0_1663.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9505682805,
+      "file_name": "tea_leaves/healthy/images/image_0_2236.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5157983601,
+      "file_name": "tea_leaves/healthy/images/image_0_1657.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8713092992,
+      "file_name": "tea_leaves/healthy/images/image_0_629.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4331526523,
+      "file_name": "tea_leaves/healthy/images/20220101_092625.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8634622128,
+      "file_name": "tea_leaves/healthy/images/image_0_70.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7410479329,
+      "file_name": "tea_leaves/healthy/images/20220101_102330.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1083515751,
+      "file_name": "tea_leaves/healthy/images/image_0_1568.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3323851886,
+      "file_name": "tea_leaves/healthy/images/image_0_3121.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9859264479,
+      "file_name": "tea_leaves/healthy/images/20220101_095737.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7742609725,
+      "file_name": "tea_leaves/healthy/images/20220101_085747.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1582323542,
+      "file_name": "tea_leaves/healthy/images/20220101_094657.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9801047360,
+      "file_name": "tea_leaves/healthy/images/20220101_101815.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4394127953,
+      "file_name": "tea_leaves/healthy/images/20220101_101105.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4651161516,
+      "file_name": "tea_leaves/healthy/images/20220101_094859.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1173700187,
+      "file_name": "tea_leaves/healthy/images/20220101_095240.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3190244768,
+      "file_name": "tea_leaves/healthy/images/image_0_2313.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4223047661,
+      "file_name": "tea_leaves/healthy/images/20220101_120223.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5124531635,
+      "file_name": "tea_leaves/healthy/images/image_0_1290.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3993583706,
+      "file_name": "tea_leaves/healthy/images/20220101_103501.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3778878073,
+      "file_name": "tea_leaves/healthy/images/image_0_2213.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5394304945,
+      "file_name": "tea_leaves/healthy/images/image_0_2561.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1319999084,
+      "file_name": "tea_leaves/healthy/images/image_0_1902.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6963770324,
+      "file_name": "tea_leaves/healthy/images/20220101_094211.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3285133285,
+      "file_name": "tea_leaves/healthy/images/image_0_3096.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5971725997,
+      "file_name": "tea_leaves/healthy/images/image_0_3648.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8743702156,
+      "file_name": "tea_leaves/healthy/images/image_0_1699.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7548482009,
+      "file_name": "tea_leaves/healthy/images/image_0_3268.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4942241068,
+      "file_name": "tea_leaves/healthy/images/20220101_122140.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2878969626,
+      "file_name": "tea_leaves/healthy/images/image_0_224.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6447969686,
+      "file_name": "tea_leaves/healthy/images/image_0_2176.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8775239117,
+      "file_name": "tea_leaves/healthy/images/image_0_1485.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9301475085,
+      "file_name": "tea_leaves/healthy/images/image_0_129.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3099520155,
+      "file_name": "tea_leaves/healthy/images/20220101_104101.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1144091048,
+      "file_name": "tea_leaves/healthy/images/image_0_1871.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6401929840,
+      "file_name": "tea_leaves/healthy/images/20220101_090532.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5372523609,
+      "file_name": "tea_leaves/healthy/images/image_0_1512.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5571307033,
+      "file_name": "tea_leaves/healthy/images/image_0_655.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5987647348,
+      "file_name": "tea_leaves/healthy/images/20220101_094446.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4030053147,
+      "file_name": "tea_leaves/healthy/images/image_0_524.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9367173833,
+      "file_name": "tea_leaves/healthy/images/20220101_085922.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2162349778,
+      "file_name": "tea_leaves/healthy/images/20220101_090457.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4916777991,
+      "file_name": "tea_leaves/healthy/images/image_0_1859.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4682912261,
+      "file_name": "tea_leaves/healthy/images/20220101_103845.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9799218505,
+      "file_name": "tea_leaves/healthy/images/image_0_1279.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9586692094,
+      "file_name": "tea_leaves/healthy/images/20220101_101211.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9361253286,
+      "file_name": "tea_leaves/healthy/images/image_0_3001.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6137493928,
+      "file_name": "tea_leaves/healthy/images/image_0_2004.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6222739955,
+      "file_name": "tea_leaves/healthy/images/20220101_091355.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1136050553,
+      "file_name": "tea_leaves/healthy/images/image_0_1018.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9420945935,
+      "file_name": "tea_leaves/healthy/images/20220101_090520.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6002145099,
+      "file_name": "tea_leaves/healthy/images/20220101_102124.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8539845044,
+      "file_name": "tea_leaves/healthy/images/20220101_104447.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8274561774,
+      "file_name": "tea_leaves/healthy/images/20220101_094336.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8957386404,
+      "file_name": "tea_leaves/healthy/images/20220101_090128.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5803093389,
+      "file_name": "tea_leaves/healthy/images/20220101_094842.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2545869245,
+      "file_name": "tea_leaves/healthy/images/image_0_1573.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7706017003,
+      "file_name": "tea_leaves/healthy/images/image_0_1015.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4072305397,
+      "file_name": "tea_leaves/healthy/images/image_0_1899.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9690184230,
+      "file_name": "tea_leaves/healthy/images/image_0_3.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2238210299,
+      "file_name": "tea_leaves/healthy/images/20220101_102840.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2380208332,
+      "file_name": "tea_leaves/healthy/images/image_0_711.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1686236156,
+      "file_name": "tea_leaves/healthy/images/20220101_093325.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5965885351,
+      "file_name": "tea_leaves/healthy/images/image_0_2016.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7751989991,
+      "file_name": "tea_leaves/healthy/images/image_0_1681.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7170654024,
+      "file_name": "tea_leaves/healthy/images/image_0_3148.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5512976912,
+      "file_name": "tea_leaves/healthy/images/20220101_102933.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5208968665,
+      "file_name": "tea_leaves/healthy/images/image_0_188.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8719808327,
+      "file_name": "tea_leaves/healthy/images/image_0_1367.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9838902669,
+      "file_name": "tea_leaves/healthy/images/20220101_101644.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7687281204,
+      "file_name": "tea_leaves/healthy/images/image_0_3048.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4119772469,
+      "file_name": "tea_leaves/healthy/images/image_0_569.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7967669956,
+      "file_name": "tea_leaves/healthy/images/20220101_102849.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2607203205,
+      "file_name": "tea_leaves/healthy/images/image_0_3467.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1375578815,
+      "file_name": "tea_leaves/healthy/images/image_0_445.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8841783444,
+      "file_name": "tea_leaves/healthy/images/image_0_3382.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1484615735,
+      "file_name": "tea_leaves/healthy/images/20220101_121855.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2382380088,
+      "file_name": "tea_leaves/healthy/images/image_0_2028.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5668942411,
+      "file_name": "tea_leaves/healthy/images/image_0_1452.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3447185256,
+      "file_name": "tea_leaves/healthy/images/20220101_103455.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1864652950,
+      "file_name": "tea_leaves/healthy/images/image_0_3288.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8590690055,
+      "file_name": "tea_leaves/healthy/images/20220101_120345.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4222918712,
+      "file_name": "tea_leaves/healthy/images/20220101_092129.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5290205070,
+      "file_name": "tea_leaves/healthy/images/image_0_1058.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4787917050,
+      "file_name": "tea_leaves/healthy/images/20220101_094726.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8240758867,
+      "file_name": "tea_leaves/healthy/images/image_0_3714.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1918534489,
+      "file_name": "tea_leaves/healthy/images/image_0_79.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8243180298,
+      "file_name": "tea_leaves/healthy/images/image_0_952.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3592539965,
+      "file_name": "tea_leaves/healthy/images/image_0_576.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 1644631473,
+      "file_name": "tea_leaves/healthy/images/image_0_806.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2097622510,
+      "file_name": "tea_leaves/healthy/images/image_0_3582.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3755957759,
+      "file_name": "tea_leaves/healthy/images/image_0_1631.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4983269576,
+      "file_name": "tea_leaves/healthy/images/image_0_746.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8689814669,
+      "file_name": "tea_leaves/healthy/images/image_0_998.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7625625218,
+      "file_name": "tea_leaves/healthy/images/20220101_102054.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8224563720,
+      "file_name": "tea_leaves/healthy/images/20220101_101234.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5427252435,
+      "file_name": "tea_leaves/healthy/images/20220101_122332.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6480102365,
+      "file_name": "tea_leaves/healthy/images/image_0_3270.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9992504543,
+      "file_name": "tea_leaves/healthy/images/image_0_939.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6533467770,
+      "file_name": "tea_leaves/healthy/images/image_0_2874.jpg",
+      "width": 256,
+      "height": 256
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 8327321724,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 4182096836,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 6856623023,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 3940784889,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 7258755820,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 4837226515,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 7082580822,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 9718542698,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 4310593027,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 7292716807,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 11,
+      "image_id": 8675684517,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 12,
+      "image_id": 7334297722,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 13,
+      "image_id": 7753314888,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 14,
+      "image_id": 3220559457,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 15,
+      "image_id": 8714621685,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 16,
+      "image_id": 9440496366,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 17,
+      "image_id": 1906426098,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 18,
+      "image_id": 3554658908,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 19,
+      "image_id": 2895820333,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 20,
+      "image_id": 3238930129,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 21,
+      "image_id": 8365073287,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 22,
+      "image_id": 9370456607,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 23,
+      "image_id": 3058414549,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 24,
+      "image_id": 4438484229,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 25,
+      "image_id": 2047459444,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 26,
+      "image_id": 9032305362,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 27,
+      "image_id": 1594541582,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 28,
+      "image_id": 1132651347,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 29,
+      "image_id": 7758831493,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 30,
+      "image_id": 5440372889,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 31,
+      "image_id": 4763744036,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 32,
+      "image_id": 2620215676,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 33,
+      "image_id": 4242363420,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 34,
+      "image_id": 8947390051,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 35,
+      "image_id": 1751306592,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 36,
+      "image_id": 1514857370,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 37,
+      "image_id": 5360996890,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 38,
+      "image_id": 1523234099,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 39,
+      "image_id": 4620654288,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 40,
+      "image_id": 3851983411,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 41,
+      "image_id": 5275866726,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 42,
+      "image_id": 7520296484,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 43,
+      "image_id": 5120946400,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 44,
+      "image_id": 1914710538,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 45,
+      "image_id": 4729518068,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 46,
+      "image_id": 3880653013,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 47,
+      "image_id": 6291510168,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 48,
+      "image_id": 9663456848,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 49,
+      "image_id": 8141182338,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 50,
+      "image_id": 9505682805,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 51,
+      "image_id": 5157983601,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 52,
+      "image_id": 8713092992,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 53,
+      "image_id": 4331526523,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 54,
+      "image_id": 8634622128,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 55,
+      "image_id": 7410479329,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 56,
+      "image_id": 1083515751,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 57,
+      "image_id": 3323851886,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 58,
+      "image_id": 9859264479,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 59,
+      "image_id": 7742609725,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 60,
+      "image_id": 1582323542,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 61,
+      "image_id": 9801047360,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 62,
+      "image_id": 4394127953,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 63,
+      "image_id": 4651161516,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 64,
+      "image_id": 1173700187,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 65,
+      "image_id": 3190244768,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 66,
+      "image_id": 4223047661,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 67,
+      "image_id": 5124531635,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 68,
+      "image_id": 3993583706,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 69,
+      "image_id": 3778878073,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 70,
+      "image_id": 5394304945,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 71,
+      "image_id": 1319999084,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 72,
+      "image_id": 6963770324,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 73,
+      "image_id": 3285133285,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 74,
+      "image_id": 5971725997,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 75,
+      "image_id": 8743702156,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 76,
+      "image_id": 7548482009,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 77,
+      "image_id": 4942241068,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 78,
+      "image_id": 2878969626,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 79,
+      "image_id": 6447969686,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 80,
+      "image_id": 8775239117,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 81,
+      "image_id": 9301475085,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 82,
+      "image_id": 3099520155,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 83,
+      "image_id": 1144091048,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 84,
+      "image_id": 6401929840,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 85,
+      "image_id": 5372523609,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 86,
+      "image_id": 5571307033,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 87,
+      "image_id": 5987647348,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 88,
+      "image_id": 4030053147,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 89,
+      "image_id": 9367173833,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 90,
+      "image_id": 2162349778,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 91,
+      "image_id": 4916777991,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 92,
+      "image_id": 4682912261,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 93,
+      "image_id": 9799218505,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 94,
+      "image_id": 9586692094,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 95,
+      "image_id": 9361253286,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 96,
+      "image_id": 6137493928,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 97,
+      "image_id": 6222739955,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 98,
+      "image_id": 1136050553,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 99,
+      "image_id": 9420945935,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 100,
+      "image_id": 6002145099,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 101,
+      "image_id": 8539845044,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 102,
+      "image_id": 8274561774,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 103,
+      "image_id": 8957386404,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 104,
+      "image_id": 5803093389,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 105,
+      "image_id": 2545869245,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 106,
+      "image_id": 7706017003,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 107,
+      "image_id": 4072305397,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 108,
+      "image_id": 9690184230,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 109,
+      "image_id": 2238210299,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 110,
+      "image_id": 2380208332,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 111,
+      "image_id": 1686236156,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 112,
+      "image_id": 5965885351,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 113,
+      "image_id": 7751989991,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 114,
+      "image_id": 7170654024,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 115,
+      "image_id": 5512976912,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 116,
+      "image_id": 5208968665,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 117,
+      "image_id": 8719808327,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 118,
+      "image_id": 9838902669,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 119,
+      "image_id": 7687281204,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 120,
+      "image_id": 4119772469,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 121,
+      "image_id": 7967669956,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 122,
+      "image_id": 2607203205,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 123,
+      "image_id": 1375578815,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 124,
+      "image_id": 8841783444,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 125,
+      "image_id": 1484615735,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 126,
+      "image_id": 2382380088,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 127,
+      "image_id": 5668942411,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 128,
+      "image_id": 3447185256,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 129,
+      "image_id": 1864652950,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 130,
+      "image_id": 8590690055,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 131,
+      "image_id": 4222918712,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 132,
+      "image_id": 5290205070,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 133,
+      "image_id": 4787917050,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 134,
+      "image_id": 8240758867,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 135,
+      "image_id": 1918534489,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 136,
+      "image_id": 8243180298,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 137,
+      "image_id": 3592539965,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 138,
+      "image_id": 1644631473,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 139,
+      "image_id": 2097622510,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 140,
+      "image_id": 3755957759,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 141,
+      "image_id": 4983269576,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 142,
+      "image_id": 8689814669,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 143,
+      "image_id": 7625625218,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 144,
+      "image_id": 8224563720,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 145,
+      "image_id": 5427252435,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 146,
+      "image_id": 6480102365,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 147,
+      "image_id": 9992504543,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    },
+    {
+      "id": 148,
+      "image_id": 6533467770,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        512.0,
+        512.0
+      ],
+      "area": 262144.0,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 0,
+      "name": "background",
+      "supercategory": "background"
+    },
+    {
+      "id": 1,
+      "name": "healthy",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 2,
+      "name": "brown_blight",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 3,
+      "name": "red_spot",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 4,
+      "name": "gray_blight",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 5,
+      "name": "algal_spot",
+      "supercategory": "tea_leaf"
+    },
+    {
+      "id": 6,
+      "name": "helopeltis",
+      "supercategory": "tea_leaf"
+    }
+  ],
+  "licenses": []
+}

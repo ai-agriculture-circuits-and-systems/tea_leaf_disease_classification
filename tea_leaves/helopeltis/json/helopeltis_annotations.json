@@ -1,0 +1,264 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 6789012123,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_999.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 6789012124,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_994.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 6789012125,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_981.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 6789012126,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_990.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 6789012127,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_979.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 6789012128,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_959.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 6789012129,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_956.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 6789012130,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_955.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 6789012131,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_945.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    },
+    {
+      "id": 6789012132,
+      "width": 512,
+      "height": 512,
+      "file_name": "image_0_936.jpg",
+      "size": 409484,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 7890123123,
+      "image_id": 6789012123,
+      "category_id": 6,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 7890123124,
+      "image_id": 6789012124,
+      "category_id": 6,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 7890123125,
+      "image_id": 6789012125,
+      "category_id": 6,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 7890123126,
+      "image_id": 6789012126,
+      "category_id": 6,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 7890123127,
+      "image_id": 6789012127,
+      "category_id": 6,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 7890123128,
+      "image_id": 6789012128,
+      "category_id": 6,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 7890123129,
+      "image_id": 6789012129,
+      "category_id": 6,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 7890123130,
+      "image_id": 6789012130,
+      "category_id": 6,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 7890123131,
+      "image_id": 6789012131,
+      "category_id": 6,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    },
+    {
+      "id": 7890123132,
+      "image_id": 6789012132,
+      "category_id": 6,
+      "segmentation": [],
+      "area": 262144,
+      "bbox": [
+        0,
+        0,
+        512,
+        512
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 6,
+      "name": "helopeltis",
+      "supercategory": "tea_leaf_disease_classification"
+    }
+  ]
+} 
