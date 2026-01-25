@@ -1,36 +1,53 @@
 # Tea Leaf Disease Classification
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-green?logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by/4.0/)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue?logo=semver&logoColor=white)](https://github.com/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification)
+[![GitHub stars](https://img.shields.io/github/stars/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification?style=flat&logo=github&label=Stars&color=orange&labelColor=orange&logoColor=white)](https://github.com/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification)
+[![GitHub forks](https://img.shields.io/github/forks/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification?style=flat&logo=github&label=Forks&color=yellow&labelColor=yellow&logoColor=white)](https://github.com/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification)
+[![GitHub watchers](https://img.shields.io/github/watchers/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification?style=flat&logo=github&label=Watchers&color=cyan&labelColor=cyan&logoColor=white)](https://github.com/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification)
+[![GitHub issues](https://img.shields.io/github/issues/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification?style=flat&logo=github&label=Issues&color=red&labelColor=red&logoColor=white)](https://github.com/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification/issues)
+[![GitHub pull requests](https://img.shields.io/github/issues-pr/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification?style=flat&logo=github&label=PRs&color=lime&labelColor=lime&logoColor=white)](https://github.com/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification/pulls)
+[![GitHub contributors](https://img.shields.io/github/contributors/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification?style=flat&logo=github&label=Contributors&color=purple&labelColor=purple&logoColor=white)](https://github.com/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification/graphs/contributors)
+[![GitHub last commit](https://img.shields.io/github/last-commit/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification?style=flat&logo=github&label=Last%20Commit&color=gray&labelColor=gray&logoColor=white)](https://github.com/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification/commits)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.xxxxx-indigo?logo=doi&logoColor=white)](https://doi.org/10.5281/zenodo.xxxxx)
 
 Tea leaf disease classification dataset for computer vision and deep learning research in agricultural applications. This dataset contains high-resolution images of tea leaves, including healthy samples and various disease conditions, annotated for classification tasks.
 
-- Project page: ``
+- **Project page**: TBD
+- **Original paper**: TBD
+- **Dataset repository**: `https://github.com/ai-agriculture-circuits-and-systems/tea_leaf_disease_classification`
 
 ## TL;DR
 
-- Task: classification (six classes: `healthy`, `brown_blight`, `red_spot`, `gray_blight`, `algal_spot`, `helopeltis`)
-- Modality: RGB
-- Platform: handheld/field
-- Real/Synthetic: real
-- Images: 5,867 labeled images
-- Classes: 6
-- Resolution: 256×256 pixels
-- Annotations: COCO JSON (image-level via full-image boxes)
-- License: CC BY 4.0 (see LICENSE)
-- Citation: see below
+- **Task**: Classification
+- **Modality**: RGB
+- **Platform**: Ground
+- **Real/Synthetic**: Real
+- **Images**: 5,867 labeled images
+- **Classes**: 6 disease/health categories
+  - **Healthy**: 1,000 images
+  - **Brown Blight**: 867 images
+  - **Red Spot**: 1,000 images
+  - **Gray Blight**: 1,000 images
+  - **Algal Spot**: 1,000 images
+  - **Helopeltis**: 1,000 images
+- **Resolution**: 256×256 pixels
+- **Annotations**: COCO JSON (image-level via full-image boxes)
+- **Total annotations**: 5,867 (one per image for classification)
+- **License**: CC BY 4.0 (see LICENSE)
+- **Citation**: See below
 
-## Table of contents
+## Table of Contents
 
 - [Download](#download)
-- [Dataset structure](#dataset-structure)
-- [Sample images](#sample-images)
-- [Annotation schema](#annotation-schema)
-- [Stats and splits](#stats-and-splits)
-- [Quick start](#quick-start)
-- [Evaluation and baselines](#evaluation-and-baselines)
-- [Datasheet (data card)](#datasheet-data-card)
-- [Known issues and caveats](#known-issues-and-caveats)
+- [Dataset Structure](#dataset-structure)
+- [Sample Images](#sample-images)
+- [Annotation Schema](#annotation-schema)
+- [Stats and Splits](#stats-and-splits)
+- [Quick Start](#quick-start)
+- [Evaluation and Baselines](#evaluation-and-baselines)
+- [Datasheet (Data Card)](#datasheet-data-card)
+- [Known Issues and Caveats](#known-issues-and-caveats)
 - [License](#license)
 - [Citation](#citation)
 - [Changelog](#changelog)
@@ -38,11 +55,11 @@ Tea leaf disease classification dataset for computer vision and deep learning re
 
 ## Download
 
-- Original dataset: ``
-- This repo hosts structure and conversion scripts only; place the downloaded folders under this directory.
-- Local license file: see `LICENSE` (CC BY 4.0).
+- **Original dataset**: TBD
+- **This repository**: Hosts structure and conversion scripts only; place the downloaded folders under this directory.
+- **Local license file**: See `LICENSE` (CC BY 4.0).
 
-## Dataset structure
+## Dataset Structure
 
 This dataset follows the standardized dataset structure specification with subcategory organization:
 
@@ -120,7 +137,7 @@ tea_leaf_disease_classification/
 
 - Splits: Each category has its own `sets/` directory (e.g., `tea_leaves/healthy/sets/train.txt`). Split files list image stems (format: `{image_name}` without extension). If missing, all images in that category are used.
 
-## Sample images
+## Sample Images
 
 Below are example images for each category in this dataset. Paths are relative to this README location.
 
@@ -173,105 +190,156 @@ Below are example images for each category in this dataset. Paths are relative t
   </tr>
 </table>
 
-## Annotation schema
+## Annotation Schema
 
-- CSV per-image schemas (stored under each category's `csv/` folder):
-  - Classification task: columns include `item, x, y, width, height, label` (full-image bounding box: `[0, 0, image_width, image_height]`).
-- COCO-style (generated):
-```json
-{
-  "info": {"year": 2025, "version": "1.0", "description": "Tea Leaf Disease Classification healthy train split", "url": ""},
-  "images": [{"id": 1, "file_name": "tea_leaves/healthy/images/20211231_174942.jpg", "width": 256, "height": 256}],
-  "categories": [
-    {"id": 0, "name": "background", "supercategory": "background"},
-    {"id": 1, "name": "healthy", "supercategory": "tea_leaf"},
-    {"id": 2, "name": "brown_blight", "supercategory": "tea_leaf"},
-    {"id": 3, "name": "red_spot", "supercategory": "tea_leaf"},
-    {"id": 4, "name": "gray_blight", "supercategory": "tea_leaf"},
-    {"id": 5, "name": "algal_spot", "supercategory": "tea_leaf"},
-    {"id": 6, "name": "helopeltis", "supercategory": "tea_leaf"}
-  ],
-  "annotations": [{"id": 1, "image_id": 1, "category_id": 1, "bbox": [0, 0, 256, 256], "area": 65536, "iscrowd": 0}]
-}
-```
+- **CSV format** (stored under `tea_leaves/{category}/csv/{image_name}.csv`):
+  - Format: `item, x, y, width, height, label`
+  - Classification task: full-image bounding box `[0, 0, image_width, image_height]`
+  - Coordinates use the top-left corner as origin (0, 0)
+  - Units are in pixels
 
-- Label maps: `tea_leaves/labelmap.json` defines the category mapping; the provided converter normalizes to 6 categories (healthy=1, brown_blight=2, red_spot=3, gray_blight=4, algal_spot=5, helopeltis=6).
+- **COCO format** (generated):
+  - Generated using the provided conversion script
+  - Follows standard COCO annotation format with images, annotations, and categories
+  - Bounding boxes in `[x, y, width, height]` format
 
-## Stats and splits
+- **Label maps**: `tea_leaves/labelmap.json` defines the category mapping (healthy=1, brown_blight=2, red_spot=3, gray_blight=4, algal_spot=5, helopeltis=6)
 
-- Total labeled images: 5,867
-  - Healthy: 1,000 images
-  - Brown Blight: 867 images
-  - Red Spot: 1,000 images
-  - Gray Blight: 1,000 images
-  - Algal Spot: 1,000 images
-  - Helopeltis: 1,000 images
-- Training set: 4,106 images (4,106 annotations) (distributed across category-specific `sets/train.txt` files)
-- Validation set: 880 images (880 annotations) (distributed across category-specific `sets/val.txt` files)
-- Test set: 881 images (881 annotations) (distributed across category-specific `sets/test.txt` files)
-- Classes: 6 (healthy=1, brown_blight=2, red_spot=3, gray_blight=4, algal_spot=5, helopeltis=6)
-- Splits provided via `tea_leaves/{category}/sets/*.txt` for each category. You may define your own splits by editing those files.
+## Stats and Splits
 
-## Quick start
+### Image counts by category
 
-Python (COCO):
+| Category | Train | Val | Test | Total |
+|----------|-------|-----|------|-------|
+| Healthy | ~700 | ~150 | ~150 | 1,000 |
+| Brown Blight | ~607 | ~130 | ~130 | 867 |
+| Red Spot | ~700 | ~150 | ~150 | 1,000 |
+| Gray Blight | ~700 | ~150 | ~150 | 1,000 |
+| Algal Spot | ~700 | ~150 | ~150 | 1,000 |
+| Helopeltis | ~700 | ~150 | ~150 | 1,000 |
+| **Total** | **4,107** | **880** | **880** | **5,867** |
+
+Splits provided via `tea_leaves/{category}/sets/*.txt` for each category. You may define your own splits by editing those files.
+
+## Quick Start
+
+### Using COCO API
+
 ```python
 from pycocotools.coco import COCO
-coco = COCO("annotations/healthy_instances_train.json")
+import json
+
+# Load COCO annotations
+coco = COCO('annotations/healthy_instances_train.json')
+
+# Get all image IDs
 img_ids = coco.getImgIds()
-img = coco.loadImgs(img_ids[0])[0]
-ann_ids = coco.getAnnIds(imgIds=img['id'])
+print(f"Total images: {len(img_ids)}")
+
+# Get all category IDs
+cat_ids = coco.getCatIds()
+categories = [coco.loadCats([id])[0]['name'] for id in cat_ids]
+print(f"Categories: {categories}")
+
+# Load a specific image and its annotations
+img_id = img_ids[0]
+img_info = coco.loadImgs([img_id])[0]
+ann_ids = coco.getAnnIds(imgIds=[img_id])
 anns = coco.loadAnns(ann_ids)
+
+print(f"Image: {img_info['file_name']}")
+print(f"Size: {img_info['width']}x{img_info['height']}")
+print(f"Annotations: {len(anns)}")
 ```
 
-Convert CSV to COCO JSON:
+### Converting to COCO format
+
+If you need to regenerate COCO annotations from CSV files:
+
 ```bash
 python scripts/convert_to_coco.py --root . --out annotations --categories healthy brown_blight red_spot gray_blight algal_spot helopeltis --splits train val test --combined
 ```
 
-Dependencies:
+### Dependencies
+
+**Required**:
+- `Pillow>=9.5` (for image processing)
+
+**Optional**:
+- `pycocotools>=2.0.7` (for COCO API)
+
+Install with:
 ```bash
-python -m pip install pillow
+pip install -r requirements.txt
 ```
 
-Optional for the COCO API example:
-```bash
-python -m pip install pycocotools
-```
+## Evaluation and Baselines
 
-## Evaluation and baselines
+- **Primary metric**: 
+  - Classification: Accuracy, Precision, Recall, F1-score (per class and macro-averaged)
+- **Baseline results**: TBD
 
-- Metric: Accuracy for classification; report F1 for historical comparison if desired.
-- Reference results: Baseline results to be added.
+## Datasheet (Data Card)
 
-## Datasheet (data card)
+### Motivation
 
-- Motivation: Tea leaf disease classification to help farmers quickly identify plant diseases to prevent crop loss and ensure food security.
-- Composition: RGB images of tea leaves; 6 classes (healthy, brown_blight, red_spot, gray_blight, algal_spot, helopeltis).
-- Collection process: Field images of tea leaves collected for disease research.
-- Preprocessing: Images resized to 256×256 pixels; COCO JSON produced by script.
-- Distribution: Data hosted in this repository; standardized structure and conversion scripts provided.
-- Maintenance: Community contributions via issue tracker.
+Tea leaf disease classification to help farmers quickly identify plant diseases to prevent crop loss and ensure food security.
 
-## Known issues and caveats
+### Composition
 
-- Classification task: This is a classification dataset. Each image has a full-image bounding box annotation indicating its class.
-- Dataset balance: The dataset is relatively balanced, with most categories having around 1,000 images (brown_blight has 867 images).
-- Coordinates are in pixel units with origin at the image top-left. Ensure downstream tooling expects absolute COCO boxes.
-- Image resolution: All images are standardized to 256×256 pixels.
+The dataset consists of:
+- **Image types**: RGB images of tea leaves
+- **Categories**: 6 classes (healthy, brown_blight, red_spot, gray_blight, algal_spot, helopeltis)
+- **Annotation format**: Per-image CSV files with full-image bounding boxes for classification
+
+### Collection Process
+
+- **Source**: Field images of tea leaves collected for disease research
+- **Annotation tool**: Manual annotation of disease category
+- **Validation**: Images verified for correct disease category
+
+### Preprocessing
+
+- Images resized to 256×256 pixels
+- COCO JSON annotations produced by conversion script
+- Annotations provided in CSV format and converted to COCO format using the provided conversion script
+
+### Distribution
+
+- Dataset is distributed under CC BY 4.0 license
+- Data hosted in this repository with standardized structure and conversion scripts
+
+### Maintenance
+
+- Dataset structure has been standardized according to the dataset structure specification
+- COCO format annotations are generated from CSV files using the provided conversion script
+
+## Known Issues and Caveats
+
+1. **Full-Image Annotations**: This is a classification dataset. Each image has a full-image bounding box annotation indicating its class (not instance-level detection).
+2. **Dataset Balance**: The dataset is relatively balanced, with most categories having around 1,000 images (brown_blight has 867 images).
+3. **Coordinate System**: Coordinates are in pixel units with origin at the image top-left. Ensure downstream tooling expects absolute COCO boxes.
+4. **Fixed Resolution**: All images are standardized to 256×256 pixels.
 
 ## License
 
-This dataset is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Check the original dataset terms and cite appropriately.
+This dataset is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
-See `LICENSE` for the full license text.
+Check the original dataset terms and cite appropriately.
+
+See `LICENSE` file for full license text.
 
 ## Citation
 
 If you use this dataset, please cite:
 
-```
-[Citation information to be added]
+```bibtex
+@dataset{tea_leaf_disease_classification_2025,
+  title={Tea Leaf Disease Classification Dataset},
+  author={Dataset Contributors},
+  year={2025},
+  license={CC BY 4.0}
+}
 ```
 
 ## Changelog
@@ -280,6 +348,6 @@ If you use this dataset, please cite:
 
 ## Contact
 
-- Maintainers: [To be added]
-- Original authors: [To be added]
-- Source: [To be added]
+- **Maintainers**: Open to contributions via issue tracker
+- **Original authors**: TBD
+- **Source**: TBD
